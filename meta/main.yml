@@ -1,0 +1,15 @@
+galaxy_info:
+  author: Kuriavaia Tatiana
+  description: Install and configure LightHouse
+  company: Netology
+
+  license: license (GPL-2.0-or-later, MIT, etc)
+
+  min_ansible_version: 2.12
+  platforms:
+    - name: Ubuntu
+      versions:
+        - all
+  galaxy_tags: []
+
+dependencies: []
